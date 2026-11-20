@@ -38,16 +38,10 @@ sections:
         My research focuses on building system software that is cost-effective and easy to use.  
 
         **Systems for AI**  
-        I am working on developing compilers and frameworks to improve the performance of AI applications. This line of research has successfully produced several papers in top-level computer science conferences, including:  
-        [IPDPS'25], [ICCAD'24](https://2024.iccad.com/accepted-papers), [ASPLOS'24](https://dl.acm.org/doi/10.1145/3617232.3624858),
-        [ATS'21](https://ieeexplore.ieee.org/document/9668221),
-        [TACO'19](https://dl.acm.org/doi/10.1145/3368305).  
+        I build compilers and memory systems for heterogeneous hardware. [T2T](publication/cgo26/) translates CUDA kernels into NPU tile instructions and received the CGO 2026 Best Paper Award. [MoonBright](publication/moonbright/) moves page-table construction onto the GPU, and [KVSwap](publication/mobisys26/) uses flash storage to run long-context models on mobile devices.
 
         **AI for Systems**  
-        Since 2023, I have been using AI to build system software in a cost-effective way. Several important papers have been published in:  
-        [IPDPS'25](https://www.ipdps.org/2025-announcements.html),
-        [ACL'24](https://aclanthology.org/2024.findings-emnlp.55.pdf),
-        [ICSE'24](https://dl.acm.org/doi/10.1145/3597503.3639212).
+        I study how learning can guide compiler decisions. [GUIDERQ](publication/guiderq/) uses reinforcement learning to reduce quantum circuit gate counts. [LEGO-compiler](publication/lego-compiler/) breaks programs into blocks that a language model can translate and verify separately.
 
         We are always looking for self-motivated PhD students.  
         For candidates with a good research track record, **full PhD scholarships are available**.  

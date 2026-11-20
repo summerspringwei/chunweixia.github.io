@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Lecturer (Assistant Professor)
+role: Lecturer in Intelligent System Software
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -53,10 +53,10 @@ interests:
   - Compiler Optimization
 
 education:
-  - area: PhD Artificial Intelligence
-    institution: Institute of Computing Technology, Chinese Academic of Sciences
+  - area: PhD in Computer Architecture
+    institution: Institute of Computing Technology, University of Chinese Academy of Sciences
     date_start: 2016-09-01
-    date_end: 2022-12-31
+    date_end: 2023-01-31
     summary: |
       Thesis on "Research on Programming and Compilation Optimization for Deep Learning Applications".
       Supervised by [Prof Huimin Cui](https://cuihuimin.github.io) and [Prof Xiaobing Feng](https://people.ucas.ac.cn/~fengxiaobing).
@@ -67,19 +67,19 @@ education:
   - area: BSc Computer Science and Technology
     institution: Tianjin University
     date_start: 2012-09-01
-    date_end: 2016-07-31
+    date_end: 2016-06-30
     summary: |
       GPA: 3.4/4.0
     
 work:
-  - position: Lecturer (Assistant Professor)
+  - position: Lecturer in Intelligent System Software
     company_name: School of Computer Science, University of Leeds
     company_url: 'https://eps.leeds.ac.uk/computing'
     company_logo: ''
     date_start: 2024-10-01
     date_end: ''
     summary: |2-
-      Lecturer in the DSS theme.
+      Member of the Distributed Systems and Services group. I teach parallel programming and supervise undergraduate, MSc and doctoral research.
   - position: Research Fellow
     company_name: School of Computer Science, University of Leeds
     company_url: 'https://eps.leeds.ac.uk/computing'
@@ -135,6 +135,12 @@ languages:
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
+  - title: CGO 2026 Best Paper Award
+    awarder: IEEE/ACM International Symposium on Code Generation and Optimization
+    date: "2026-01-31"
+    url: https://doi.org/10.1109/CGO68049.2026.11395190
+    summary: |
+      Our T2T compiler translates CUDA kernels to NPU tile instructions using two-dimensional vectorization.
   - title: 2023 ACM SIGHPC China Doctoral Dissertation Award
     url: https://www.acmturc.com/2023/en/mobile/doctoral_thesis_award.html
     date: '2023-11-25'
@@ -148,9 +154,9 @@ awards:
 ## About Me
 
 
-I am a Lecturer (Assistant Professor) at the School of Computer Science at the University of Leeds. 
+I am a Lecturer in Intelligent System Software at the School of Computer Science at the University of Leeds.
 I am also a member of the [Distributed Systems and Services Group](https://engineering.leeds.ac.uk/info/201552/our_research/294/distributed_systems_and_services) at Leeds.
-I am a recipient of the **2023 ACM SIGHPC China Doctoral Dissertation Award**.
+I am a Fellow of Advance HE (FHEA). Our paper on the T2T compiler received the CGO 2026 Best Paper Award. I received the 2023 ACM SIGHPC China Doctoral Dissertation Award.
 
 My research broadly covers computer architecture, compilers, heterogeneous computing, distributed systems, and deep learning.
 My current **research interests** include two main areas: (1) building system software using large language models, and (2) creating scalable and cost-effective infrastructures for AI applications: 

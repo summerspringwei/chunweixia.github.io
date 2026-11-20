@@ -13,11 +13,11 @@ authors:
 #   - 'Equal contribution'
 #   - 'Equal contribution'
 
-date: '2026-03-01T00:00:00Z'
-doi: ''
+date: '2026-06-21T00:00:00Z'
+doi: '10.1145/3745756.3809234'
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2026-03-01T00:00:00Z'
+publishDate: '2026-06-21T00:00:00Z'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -25,7 +25,7 @@ publishDate: '2026-03-01T00:00:00Z'
 publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
-publication: In *The 24th ACM International Conference on Mobile Systems, Applications, and Services* (Conditional Accepted) 
+publication: In *The 24th ACM International Conference on Mobile Systems, Applications, and Services*
 publication_short: In *ACM MobiSys '26*
 
 abstract: Language models (LMs) underpin emerging mobile and embedded AI applications like meeting and video summarization and document analysis, which often require processing multiple long-context inputs. Running an LM locally on-device improves privacy, enables offline use, and reduces cost, but long-context inference quickly hits a memory capacity wall as the key-value (KV) cache grows linearly with context length and batch size. Existing KV-cache offloading schemes are designed to transfer cache data from GPU memory to CPU memory; however, they are not suitable for embedded and mobile systems, where the CPU and GPU (or NPU) typically share a unified memory and the non-volatile secondary storage (disk) offers limited I/O bandwidth. We present KVSwap, a software framework tailored for local devices that achieves high memory efficiency while effectively leveraging disk storage. KVSwap stores the full cache on disk, uses highly compact in-memory metadata to predict which entries to preload, overlaps computation with hardware-aware disk access, and orchestrates read patterns to match storage device characteristics. Our evaluation shows that across representative LMs and storage types, KVSwap delivers higher throughput under tight memory budgets while maintaining generation quality over existing KV cache offloading schemes.
@@ -48,7 +48,7 @@ featured: true
 #   url: http://example.org
 
 url_pdf: 'https://arxiv.org/pdf/2511.11907'
-url_code: ''
+url_code: 'https://github.com/hwhwz23/KVSWAP-CODE'
 url_dataset: ''
 url_poster: ''
 url_project: ''

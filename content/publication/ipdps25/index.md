@@ -9,7 +9,8 @@ authors:
   - Chunwei Xia
   - Zheng Wang
 
-date: '2025-01-02T00:00:00Z'
+doi: '10.1109/IPDPS64566.2025.00020'
+date: '2025-06-03T00:00:00Z'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2025-01-02T00:00:00Z"
@@ -24,7 +25,7 @@ publication: "In 39th IEEE International Parallel & Distributed Processing Sympo
 publication_short: "IPDPS'25"
 publication_url: "https://www.ipdps.org/ipdps2025"
 
-url_pdf: "publications/ipdps25.pdf"
+url_pdf: "ipdps25.pdf"
 url_code: 'https://github.com/summerspringwei/TT4GNN/'
 
 featured: false
