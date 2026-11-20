@@ -1,0 +1,5 @@
+/* Hide the two thumbnails in the homepage collection. */
+#papers a.aspect-video[href$="/publication/mobisys26/"],
+#papers a.aspect-video[href$="/publication/acl24/"] {
+  display: none;
+}

@@ -24,5 +24,5 @@ publication_short: OSDI 2026
 featured: true
 url_pdf: https://www.usenix.org/system/files/osdi26-zhang-yangyu.pdf
 url_code: https://github.com/MoonBright-project
-summary: MoonBright moves page-table construction onto the GPU to reduce the time spent allocating memory.
+summary: 'OSDI 2026 (CCF A). MoonBright moves page-table construction onto the GPU to speed up memory allocation.'
 ---

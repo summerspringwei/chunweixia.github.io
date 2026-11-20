@@ -30,13 +30,13 @@ publishDate: "2024-10-21T00:00:00Z"
 publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
-publication: In *The 2024 Conference on Empirical Methods in Natural Language Processing*
-publication_short: In *EMNLP '24*
+publication: "In *Findings of the Association for Computational Linguistics: EMNLP 2024*"
+publication_short: In *Findings of EMNLP 2024*
 
 abstract: "Compilers are complex software containing millions of lines of code, taking years to develop. This paper investigates to what extent Large Language Models (LLMs) can replace hand-crafted compilers in translating high-level programming languages to machine instructions, using C to x86 assembly as a case study. We identify two challenges of using LLMs for code translation and introduce two novel data pre-processing techniques to address the challenges: numerical value conversion and training data resampling. While only using a 13B model, our approach achieves a behavioral accuracy of over 91%, outperforming the much larger GPT-4 Turbo model by over 50%. Our results are encouraging, showing that LLMs have the potential to transform how compilation tools are constructed."
 
 # Summary. An optional shortened abstract.
-summary: ''
+summary: 'Findings of EMNLP 2024 (main conference: CCF B). This study evaluates how well language models translate C programs into x86 assembly.'
 
 tags:
   - Large Language Model for Compiler
