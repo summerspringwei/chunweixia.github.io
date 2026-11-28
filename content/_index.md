@@ -43,6 +43,8 @@ sections:
         **AI for Systems**  
         I study how learning can guide compiler decisions. [GUIDERQ](publication/guiderq/) uses reinforcement learning to reduce quantum circuit gate counts. [LEGO-compiler](publication/lego-compiler/) breaks programs into blocks that a language model can translate and verify separately.
 
+        **2027 PhD opportunity in AI systems software.** Professor Zheng Wang and I are recruiting for October 2027. International applicants can compete for a 3.5-year EPSRC studentship covering full fees and a tax-free stipend. Apply by **29 January 2027**. [View the project, funding and application details](post/phd-ai-systems-2027/).
+
         We are always looking for self-motivated PhD students.  
         For candidates with a good research track record, **full PhD scholarships are available**.  
         Feel free to email me if you are interested.  
