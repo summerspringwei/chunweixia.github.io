@@ -65,7 +65,7 @@ sections:
           - publication
         featured_only: true
     design:
-      view: article-grid
+      view: featured-publication
       columns: 2
   - block: collection
     content:
